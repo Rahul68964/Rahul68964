@@ -1,141 +1,132 @@
-<h1 align="center">Hi 👋, I'm Rahul Kshirsagar</h1>
-<h3 align="center">Computer Science & AI Engineer | Full-Stack Developer | AI/ML Enthusiast</h3>
-
-<p align="center">
+<!-- Header Section -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/greeting.gif" width="200" alt="Animated Greeting"/>
+  
+  <h1>Hi 👋, I'm Rahul Kshirsagar</h1>
+  
+  <!-- Animated Typing SVG -->
   <a href="https://github.com/Rahul68964">
-    <img src="https://img.shields.io/github/followers/yourusername?label=Followers&style=social" />
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Computer+Science+%26+AI+Engineer;Full-Stack+Developer;AI%2FML+Enthusiast;MERN+Stack+%26+Agile+Practitioner&center=true&width=500&height=50&color=38B2AC&vCenter=true&size=22" alt="Typing SVG">
   </a>
-  <a href="https://www.linkedin.com/in/rahul-kshirsagar-24bb40286">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
-  </a>
-  <a href="mailto:rahul844609@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail" />
-  </a>
-</p>
+  <br>
 
----
+  <p>
+    <a href="https://github.com/Rahul68964?tab=followers">
+      <img src="https://img.shields.io/github/followers/Rahul68964?label=Followers&style=for-the-badge&color=282a36&logoColor=white" alt="Followers" />
+    </a>
+    <a href="https://www.linkedin.com/in/rahul-kshirsagar-24bb40286">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:rahul844609@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
+    </a>
+    <a href="https://leetcode.com/u/rahul422/">
+      <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+    </a>
+  </p>
+</div>
+
+<hr>
 
 ## 🚀 About Me
 
-🎓 B.Tech Computer Science & Engineering (AI) student at **VIIT Pune**  
-📍 Pune, Maharashtra, India  
-💡 Passionate about building scalable full-stack applications and AI-powered systems  
-⚡ Specialized in MERN Stack, Django REST Framework, AI/ML, NLP, and 3D Web Technologies  
-📈 CGPA: **9.05**
+🎓 **B.Tech Computer Science & Engineering (AI)** | VIIT Pune (CGPA: **9.05**)
+📍 Pune, Maharashtra, India
+
+I am a passionate software engineer and freelance developer focused on building scalable full-stack applications and integrating advanced AI/ML systems. From optimizing deep technical performance metrics using robust SDLC and Agile workflows to designing immersive 3D web experiences, I thrive at the intersection of modern web development and artificial intelligence.
 
 ---
 
 ## 🧠 What I Do
 
-- 🔹 Full-Stack Web Development
-- 🔹 AI & Machine Learning Applications
-- 🔹 REST API Development
-- 🔹 NLP & LLM Integrations
-- 🔹 System Design & Backend Engineering
-- 🔹 3D Web Experiences using Three.js & WebGL
+- ⚛️ **Full-Stack Web Development:** Specialized in the MERN Stack and Django REST Framework.
+- 🤖 **AI & Machine Learning:** NLP integrations, High-Fidelity Generative AI, and CI/CD framework development for LLMs.
+- ⚙️ **System Architecture:** REST API design, automated testing protocols, and robust backend engineering.
+- 🌌 **3D Web Experiences:** Building interactive environments using Three.js & WebGL.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
-![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
+<div align="center">
+  
+  ### 👨‍💻 Languages
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css" alt="Languages" />
+  </a>
 
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux)
+  ### 🌐 Frontend & 3D
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,redux,tailwind,threejs" alt="Frontend" />
+  </a>
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
+  ### ⚙️ Backend & Databases
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,mongodb,mysql" alt="Backend" />
+  </a>
 
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+  ### 🧰 AI, Tools & Platforms
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=tensorflow,git,github,docker,postman" alt="Tools" />
+  </a>
 
-### 🤖 AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
-![NLP](https://img.shields.io/badge/NLP-AI-blueviolet?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-GenerativeAI-orange?style=for-the-badge)
-
-### 🧰 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
+</div>
 
 ---
 
 ## 💼 Experience
 
-### 💻 Software Engineer Trainee — UST Global
-- Built AI-powered automation pipelines for processing technical documentation
-- Automated DITA XML generation and SVG creation using NLP & ML
-- Reduced document processing time by **70%**
-
-### 🚀 Software Engineer Intern — The Data Tech Labs Inc
-- Developed **FitFlow**, an AI-powered fitness platform serving 500+ users
-- Improved API performance by **45%**
-- Built scalable backend systems with Django REST & MySQL
+<table>
+  <tr>
+    <td width="50%">
+      <h3>💻 Software Engineer Trainee</h3>
+      <b>UST Global</b>
+      <ul>
+        <li>Built AI-powered automation pipelines for processing technical documentation.</li>
+        <li>Automated DITA XML generation and SVG creation using NLP & ML.</li>
+        <li>Reduced document processing time by <b>70%</b>.</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3>🚀 Software Engineer Intern</h3>
+      <b>The Data Tech Labs Inc</b>
+      <ul>
+        <li>Developed <b>FitFlow</b>, an AI-powered fitness platform serving 500+ users.</li>
+        <li>Improved REST API performance by <b>45%</b>.</li>
+        <li>Built scalable backend infrastructure with Django & MySQL.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🔥 Featured Projects
 
-### 🧏 Shravan AI — Sign Language Translation Platform
-- Real-time voice/text to sign language conversion
-- Built with Three.js, Django REST, NLP, MongoDB
-- 95% translation accuracy using Hamnosys notation
+> **[🧏 Shravan AI — Sign Language Translation Platform](https://github.com/Rahul68964)**  
+> Built with Three.js, Django REST, NLP, and MongoDB. Achieved **95% translation accuracy** using Hamnosys notation for real-time voice/text to sign language conversion.
 
-### 🛒 Full-Stack E-Commerce Platform
-- MERN stack e-commerce app with Stripe integration
-- Recommendation engine, analytics dashboard, JWT auth
+> **[🛒 Full-Stack E-Commerce Platform](https://github.com/Rahul68964)**  
+> A multi-page, highly scalable MERN stack application featuring Stripe payment integration, a custom recommendation engine, and secure JWT authentication.
 
-### 🌍 Connect-Net — Worker Hirer Marketplace
-- Geolocation-based marketplace using Google Maps API
-- Real-time chat, bidding system, ratings & reviews
+> **[🌍 Connect-Net — Worker Hirer Marketplace](https://github.com/Rahul68964)**  
+> A geolocation-based hiring marketplace utilizing the Google Maps API, featuring real-time chat, bidding mechanics, and dynamic rating systems.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rahul68964&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul68964&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
+</div>
+<br>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul68964&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="60%" />
+</div>
 
 ---
 
-## 🏆 Achievements
-
-- 🎯 Built production-level AI & full-stack applications
-- 🚀 Developed systems serving 500+ active users
-- 📚 Strong foundation in DSA, OOP, DBMS, OS, CN & System Design
-- ⚡ Passionate about scalable software and AI innovation
-
----
-
-## 📫 Connect With Me
-
-- 📧 Email: **rahul844609@gmail.com**
-- 💼 LinkedIn: https://www.linkedin.com/in/rahul-kshirsagar-24bb40286/
-- 💻 GitHub: https://github.com/Rahul68964
-- 🧠 LeetCode: https://leetcode.com/u/rahul422/
-
----
-
-⭐ *Always building, always learning, always improving.*
+<div align="center">
+  <i>⭐ Always building, always learning, always improving. ⭐</i>
+</div>
