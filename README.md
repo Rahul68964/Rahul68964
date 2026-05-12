@@ -2,10 +2,10 @@
 <h3 align="center">Computer Science & AI Engineer | Full-Stack Developer | AI/ML Enthusiast</h3>
 
 <p align="center">
-  <a href="https://github.com/yourusername">
+  <a href="https://github.com/Rahul68964">
     <img src="https://img.shields.io/github/followers/yourusername?label=Followers&style=social" />
   </a>
-  <a href="https://linkedin.com/in/yourlinkedin">
+  <a href="https://www.linkedin.com/in/rahul-kshirsagar-24bb40286">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
   </a>
   <a href="mailto:rahul844609@gmail.com">
@@ -132,9 +132,9 @@
 ## 📫 Connect With Me
 
 - 📧 Email: **rahul844609@gmail.com**
-- 💼 LinkedIn: https://linkedin.com/in/yourlinkedin
-- 💻 GitHub: https://github.com/yourusername
-- 🧠 LeetCode: https://leetcode.com/yourusername
+- 💼 LinkedIn: https://www.linkedin.com/in/rahul-kshirsagar-24bb40286/
+- 💻 GitHub: https://github.com/Rahul68964
+- 🧠 LeetCode: https://leetcode.com/u/rahul422/
 
 ---
 
